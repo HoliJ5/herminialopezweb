@@ -406,9 +406,8 @@
                 const numeroWhatsApp = "34644241265";
                 const textoMensaje = obra.almacen === 1 
                     ? `¡Hola! Me gustaría comprar / pedir información sobre "${obra.titulo}".` 
-                    : `¡Hola! Me gustaría solicitar información sobre "${[].concat(obra.tipo).join(', ')}"${obra.subtipo ? `, "${obra.subtipo}"` : ''}.`;
+                    : `¡Hola! Me gustaría solicitar información sobre "${obra.titulo}"${obra.subtipo && obra.subtipo !== obra.titulo ? ` (${obra.subtipo})` : ''}.`;
                 const mensaje = encodeURIComponent(textoMensaje);
-                
                 modalWhatsapp.href = `https://wa.me/${numeroWhatsApp}?text=${mensaje}`;
 
                 sliderTrack.innerHTML = '';
