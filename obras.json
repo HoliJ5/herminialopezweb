@@ -86,6 +86,60 @@
   },
   {
     "tipo": ["Abanicos artesanales","Bodas y eventos"],
+    "subtipo": "Pintado a mano",
+    "titulo": "Abanico Dune - Aves en vuelo",
+    "subtitulo": "Madera natural, medida cerrado 16cm, tela algodón bronce, pintado a mano",
+    "imagen": "img/Dune.webp",
+    "imagenes": [
+      "img/Dune_1.webp",
+      "img/Dune_2.webp"
+    ],
+    "almacen": 1,
+    "precio": "50€",
+    "tipo-venta": "Ropa y complementos"
+  },
+  {
+    "tipo": ["Abanicos artesanales","Bodas y eventos"],
+    "subtipo": "Pintado a mano",
+    "titulo": "Abanico Bruma - Tonos dorados",
+    "subtitulo": "Madera natural, medida cerrado 23cm, tela algodón negra, pintado a mano",
+    "imagen": "img/Bruma.webp",
+    "imagenes": [
+      "img/Bruma_1.webp"
+    ],
+    "almacen": 1,
+    "precio": "45€",
+    "tipo-venta": "Ropa y complementos"
+  },
+  {
+    "tipo": ["Abanicos artesanales","Bodas y eventos"],
+    "subtipo": "Pintado a mano",
+    "titulo": "Abanico Hana - Flor metalizada",
+    "subtitulo": "Madera de abedul, medida cerrado 24cm, tela lino natural tostado, pintado a mano",
+    "imagen": "img/Hana.webp",
+    "imagenes": [
+      "img/Hana_1.webp",
+      "img/Hana_2.webp"
+    ],
+    "almacen": 1,
+    "precio": "45€",
+    "tipo-venta": "Ropa y complementos"
+  },
+  {
+    "tipo": ["Abanicos artesanales","Bodas y eventos"],
+    "subtipo": "Pintado a mano",
+    "titulo": "Abanico Sora - Golondrinas en vuelo",
+    "subtitulo": "Madera natural en puñal, medida cerrado 22cm, tela algodón rojo, pintado a mano",
+    "imagen": "img/Sora.webp",
+    "imagenes": [
+      "img/Sora_1.webp"
+    ],
+    "almacen": 1,
+    "precio": "70€",
+    "tipo-venta": "Ropa y complementos"
+  },
+  {
+    "tipo": ["Abanicos artesanales","Bodas y eventos"],
     "subtipo": "Abanicos de alta artesanía",
     "titulo": "Abanico Bordado Estrellas",
     "subtitulo": "Madera de kotibe, medida cerrado 25cm, tela lino natural, desflecado a mano",
@@ -121,6 +175,19 @@
       "img/abanico-seda-pajaro_2.webp"
     ],
     "almacen": 0
+  },
+  {
+    "tipo": ["Abanicos artesanales","Bodas y eventos"],
+    "subtipo": "Pintado a mano",
+    "titulo": "Abanico Estela - Lunar",
+    "subtitulo": "Madera natural, medida cerrado 19cm, tela algodón burdeos, pintado a mano",
+    "imagen": "img/Estela.webp",
+    "imagenes": [
+      "img/Estela_1.webp"
+    ],
+    "almacen": 1,
+    "precio": "25€",
+    "tipo-venta": "Ropa y complementos"
   },
   {
     "tipo": ["Abanicos artesanales"],
@@ -469,6 +536,17 @@
     "almacen": 0
   },
   {
+    "tipo": ["Complementos pintados a mano"],
+    "subtipo": "Navidad",
+    "titulo": "Adorno San Mateo Navidad",
+    "subtitulo": "Rodaja madera con cuerda yute pintado a mano 9cm",
+    "imagen": "img/Adorno_San_Mateo_navidad.webp",
+    "imagenes": [],
+    "almacen": 1,
+    "precio": "20€",
+    "tipo-venta": "Navidad"
+  },
+  {
     "tipo": ["Abanicos artesanales"],
     "subtipo": "Pintado a mano",
     "titulo": "Abanico Garzas y Bambú",
@@ -615,6 +693,17 @@
       "img/lazo-Marina-y-jose_5.webp"
     ],
     "almacen": 0
+  },
+  {
+    "tipo": ["Abanicos artesanales","Bodas y eventos"],
+    "subtipo": "Pintado a mano",
+    "titulo": "Abanico Virgen de Araceli Pastora Ref 11",
+    "subtitulo": "Madera de abedul calado, medida cerrado 24cm, tela algodón, pintado a mano",
+    "imagen": "img/Pastora_ref11.webp",
+    "imagenes": [],
+    "almacen": 1,
+    "precio": "95€",
+    "tipo-venta": "Ropa y complementos"
   },
   {
     "tipo": ["Bodas y eventos"],
