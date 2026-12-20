@@ -543,7 +543,7 @@
     "imagen": "img/Adorno_San_Mateo_navidad.webp",
     "imagenes": [],
     "almacen": 1,
-    "precio": "20€",
+    "precio": "VENDIDO",
     "tipo-venta": "Navidad"
   },
   {
@@ -1395,7 +1395,7 @@
       "img/Navidad bola flamenco.webp"
     ],
     "almacen": 1,
-    "precio": "Desde 7€",
+    "precio": "VENDIDOS",
     "tipo-venta": "Navidad"
   },
   {
